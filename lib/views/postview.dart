@@ -9,17 +9,19 @@ class ProfileView extends StatelessWidget {
   final UserData userdata = UserData();
   final Userpost userpost;
 
-  var nametxtstle = const TextStyle(
-    fontSize: 20,
-    fontWeight: FontWeight.bold,
-  );
-  var boldtxtstle = const TextStyle(
+   final TextStyle nametxtstle = const TextStyle(
+    fontSize: 16,
     fontWeight: FontWeight.bold,
   );
 
-  var boldtxtstle1 = const TextStyle(
+  final TextStyle boldtxtstle = const TextStyle(
+    fontSize: 14,
     fontWeight: FontWeight.bold,
-    fontSize: 16,
+  );
+
+  final TextStyle boldtxtstle1 = const TextStyle(
+    fontSize: 12,
+    fontWeight: FontWeight.bold,
   );
   
   Widget commentbtn (Usercomment usercomment) => Padding(

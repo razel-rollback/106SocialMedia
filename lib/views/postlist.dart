@@ -45,7 +45,7 @@ class _PostlistState extends State<Postlist> {
           foregroundColor: Colors.grey,
         ),
         onPressed: () {
-          //gotoPage(context, Commentview(userpost: userpost));
+             gotoPage(context, ProfileView(userpost: userpost));
         },
         icon: const Icon(Icons.comment),
         label: const  Text('Comment'),
@@ -117,10 +117,10 @@ class _PostlistState extends State<Postlist> {
 
   @override
   Widget build(BuildContext context) {
-    return SingleChildScrollView(
-      scrollDirection: Axis.vertical,
-      child: ListView(
+    return 
+       ListView(
         shrinkWrap: true,
+        physics: NeverScrollableScrollPhysics(),
         children: widget.userdata.userList.map((userpost){
           return InkWell(
             onTap: (){
@@ -130,7 +130,6 @@ class _PostlistState extends State<Postlist> {
           );
 
         }).toList(),
-      ),
-    );
+      );
   }
 }

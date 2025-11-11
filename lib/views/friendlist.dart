@@ -7,7 +7,7 @@ class Friendlist extends StatelessWidget {
 
 final UserData userdata;
 
-  var followTextStle = const TextStyle(
+  final followTextStle =  TextStyle(
     fontSize: 20,
     fontWeight: FontWeight.bold,
   ); 
@@ -54,7 +54,7 @@ final UserData userdata;
           Text('${userdata.friendlist.length} Friends'),
         ],),),
        const SizedBox(height: 10),
-       SizedBox(height: 360, child: friendListGrid()),
+       SizedBox(height: 300, child: friendListGrid()),
        SizedBox(height: 10, child: Container(color: Colors.grey[300]),)
 
       ],
